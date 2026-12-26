@@ -1,4 +1,4 @@
-import type { StringLiteral } from "npm:ts-morph@24.0.0";
+import type { StringLiteral } from "npm:ts-morph@29.1.0";
 
 export type Dependency = {
   specifier: string;
